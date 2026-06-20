@@ -1,0 +1,124 @@
+Design Prompt for AI Design Tools
+====================================
+
+Target Page: Student Dashboard (Home Screen)
+App: Student GC Exam Preparation Platform
+Platform: Mobile-first (also works on web)
+
+---
+
+OVERVIEW:
+Design a mobile app dashboard that students see right after logging in. This is the HOME screen - it should give a quick overview of their progress, motivate them to practice, and provide easy navigation to key features.
+
+---
+
+USER FLOW:
+1. Student opens the app / logs in
+2. Lands on this dashboard
+3. Can see their stats, recent activity, and quick actions
+4. Taps cards/buttons to navigate to exams, results, rankings, etc.
+
+---
+
+PAGE STRUCTURE:
+
+HEADER / TOP BAR:
+- Greeting: "Hello, Ahmed!" (use student's first name)
+- Subtitle: "Ready to practice today?" or motivational quote
+- Profile avatar circle on the right (with first letter of name)
+- Small notification bell icon with red dot for unread count
+
+STATS ROW (3 cards in a row):
+Three compact stat cards showing:
+1. Exams Taken: number with a book icon (e.g. "8")
+2. Average Score: percentage with a trend icon (e.g. "72%")
+3. Rank: position with a trophy icon (e.g. "#5")
+Each card: white background, rounded corners, colored icon at top, number big and bold, label small below
+
+QUICK ACTIONS SECTION:
+Title: "Quick Actions"
+Row of 2-3 action buttons/cards:
+1. "Practice Exams" - primary colored button, quiz icon -> goes to exam years list
+2. "Mock Test" - outlined button, timer icon -> goes to mock exams
+3. "View Rankings" - outlined button, trophy icon -> goes to rankings
+
+SUBJECT PERFORMANCE SECTION:
+Title: "Your Performance"
+A list of subjects the student has taken exams in, showing:
+- Subject name (e.g. "Mathematics")
+- Progress bar showing average score (colored: green if >=70%, orange if <70%)
+- Score percentage on the right (e.g. "85%")
+- Small icon for each subject
+
+Max 5 subjects shown, with "See All" link if more exist
+
+RECENT RESULTS SECTION:
+Title: "Recent Results"
+List of recent exam results (last 3-5), each showing:
+- Exam title (e.g. "GC Mathematics 2023")
+- Score in a colored circle (green if >=70%, orange if <70%)
+- Score text like "8/10 correct"
+- Date/time of completion
+
+BOTTOM NAVIGATION BAR:
+4 tabs with icons:
+1. Home (house icon) - ACTIVE, filled
+2. Exams (quiz/assignment icon) - outlined
+3. Results (chart/bar icon) - outlined
+4. Rankings (trophy icon) - outlined
+
+Active tab: primary color filled icon + label
+Inactive: gray outlined icon + label
+
+---
+
+EMPTY STATE (new student, no data yet):
+- Stats show zeros
+- Performance section shows: "Take your first exam to see your performance!"
+- Recent results shows: "No results yet. Start practicing!"
+- Encouraging illustration or icon
+
+---
+
+STYLE GUIDELINES:
+- Light background (#F8FAFC or similar off-white)
+- White cards with subtle shadow for each section
+- Primary color: Indigo/blue
+- Score colors: Green (#10B981) for good, Orange (#F59E0B) for needs improvement
+- Clean sans-serif typography
+- Stats should be prominent and easy to scan
+- Cards should have 16-20px rounded corners
+- Spacing between sections: 20-24px
+- Each section should feel distinct but cohesive
+
+---
+
+DATA TO DISPLAY:
+- Student name: "Ahmed"
+- Exams taken: 8
+- Average score: 72%
+- Rank: #5
+- Subjects: Mathematics (85%), English (72%), Physics (68%), Chemistry (55%), Biology (90%)
+- Recent results:
+  1. GC Biology 2023 - 90% (9/10) - 2 hours ago
+  2. GC Chemistry 2023 - 55% (5/10) - Yesterday
+  3. GC Physics 2023 - 68% (7/10) - 2 days ago
+
+---
+
+SCREEN DIMENSIONS:
+- Mobile: 390 x 844 (iPhone 14 size)
+- Scrollable content
+
+---
+
+REFERENCE APPS:
+- Duolingo home screen (stats, streaks, quick actions)
+- Google Fit dashboard (stat cards, progress)
+- Spotify home (greeting, cards, quick access)
+- MyFitnessPal (daily stats, recent activity)
+
+---
+
+WHAT TO GENERATE:
+Create a high-fidelity mobile UI design for this student dashboard. Focus on making the stats glanceable and motivating. The design should feel encouraging and make students want to practice more. Quick actions should be prominent and easy to tap. The overall feel should be clean, modern, and student-friendly.

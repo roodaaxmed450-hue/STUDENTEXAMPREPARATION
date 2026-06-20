@@ -1,0 +1,134 @@
+Design Prompt for AI Design Tools
+====================================
+
+Target Page: Exam Taking Screen
+App: Student GC Exam Preparation Platform
+Platform: Mobile-first (also works on web)
+
+---
+
+OVERVIEW:
+Design a mobile app screen where students take a timed multiple-choice exam. This is the CORE experience of the app - where students spend most of their time. The screen must feel focused, clean, and encouraging while showing all necessary exam info.
+
+---
+
+USER FLOW:
+1. Student selected a year -> subject -> exam
+2. Student sees this screen with the first question
+3. Student selects an answer (A, B, C, or D)
+4. Student taps "Next" to go to the next question
+5. After all questions, student sees a "Submit" button
+6. After submit, results are shown
+
+---
+
+PAGE STRUCTURE:
+
+HEADER / TOP BAR:
+- Back button (top left) - with warning "Are you sure? Your progress will be lost"
+- Exam title in center (e.g. "GC Mathematics 2023")
+- Timer countdown on top right (e.g. "45:30" in a colored pill/badge)
+- Timer should turn red/orange when under 5 minutes
+
+PROGRESS BAR:
+- Below the header, a thin progress bar showing how many questions are done
+- Text like "Question 3 of 10"
+- The bar fills with a gradient color as student progresses
+
+QUESTION CARD (main content area):
+- Question number badge (e.g. "Q3" in a small circle/pill)
+- Question text in clear readable font (size 16-18)
+- The text can be long, so it should be scrollable if needed
+
+ANSWER OPTIONS:
+- 4 options displayed as large tappable cards/buttons
+- Each option shows: Letter (A, B, C, D) + Answer text
+- Layout: Vertical list, one option per row
+- Unselected: White background with subtle border, letter on the left
+- Selected: Colored background (primary color with white text), checkmark appears
+- Options should have rounded corners (12-16px)
+- Good spacing between options for easy tapping
+
+BOTTOM NAVIGATION AREA:
+- Previous button (left, outlined/ghost style) - disabled on first question
+- Question navigator dots or numbers in the middle (showing all 10 questions as small dots, answered ones filled)
+- Next button (right, filled/solid style) - changes to "Submit" on last question
+- The Next/Submit button should be prominent and easy to tap
+
+---
+
+QUESTION NAVIGATOR (expandable):
+- A way to jump between questions
+- Could be a grid of small numbered circles at the bottom
+- Answered questions = filled circle
+- Current question = highlighted
+- Unanswered = outlined circle
+- Can be toggled with a small grid icon button
+
+---
+
+STATES TO DESIGN:
+
+1. NORMAL STATE:
+   - Question displayed, no answer selected yet
+   - Next button is disabled until an answer is selected
+
+2. ANSWER SELECTED STATE:
+   - One option highlighted with primary color
+   - Next button becomes active/enabled
+
+3. LAST QUESTION STATE:
+   - Next button changes to "Submit Exam"
+   - Submit button could be a different color (green) to stand out
+
+4. TIMER WARNING STATE:
+   - When under 5 minutes, timer turns red/orange
+   - Subtle pulsing animation on the timer
+
+5. SUBMIT CONFIRMATION:
+   - A bottom sheet or dialog asking "Are you sure?"
+   - Shows: X questions answered, Y unanswered
+   - Two buttons: "Go Back" and "Submit"
+
+---
+
+STYLE GUIDELINES:
+- Clean, focused design - no distractions
+- Color scheme: White/light gray background, primary indigo/blue accents
+- Selected answer: Primary color fill with white text
+- Timer: Green when plenty of time, orange when <5 min, red when <1 min
+- Progress bar: Gradient fill matching primary color
+- Typography: Clear and readable, question text should be the focus
+- Answer option cards should be LARGE and easy to tap
+- Minimal visual clutter - the question and answers should dominate
+
+---
+
+DATA TO DISPLAY:
+- Exam: "GC Mathematics 2023"
+- Timer: 60:00 counting down
+- Questions: 10 total
+- Question text example: "What is the value of x if 2x + 5 = 15?"
+- Options example:
+  A) 3
+  B) 5
+  C) 7
+  D) 10
+
+---
+
+SCREEN DIMENSIONS:
+- Mobile: 390 x 844 (iPhone 14 size)
+
+---
+
+REFERENCE APPS:
+- Duolingo quiz screen (clean, focused, progress bar)
+- Google Forms quiz mode (simple option selection)
+- Kahoot (fun, engaging quiz interface)
+- Quizlet test mode (clean question/answer layout)
+
+---
+
+WHAT TO GENERATE:
+Create a high-fidelity mobile UI design for this exam-taking screen. Focus on making the question and answer options the hero of the screen. The design should feel focused but not stressful - students should feel in control. The timer and progress should be visible but not dominating. Answer options should be large, clear, and satisfying to tap.

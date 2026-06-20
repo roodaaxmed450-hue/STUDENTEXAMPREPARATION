@@ -1,0 +1,91 @@
+Design Prompt for AI Design Tools
+====================================
+
+Target Page: Exam Years Selection Screen
+App: Student GC Exam Preparation Platform
+Platform: Mobile-first (also works on web)
+
+---
+
+OVERVIEW:
+Design a mobile app screen for a student exam preparation platform. This is the MAIN screen students see after logging in. It shows a list of past national exam years (2021, 2022, 2023, 2024, 2025) that students can select to practice. This is the primary navigation entry point for the entire app.
+
+---
+
+USER FLOW:
+1. Student logs in (already done)
+2. Lands on THIS screen - sees past GC exam years
+3. Taps a year -> goes to subjects list for that year
+4. Taps a subject -> starts exam
+
+---
+
+PAGE STRUCTURE:
+
+HEADER:
+- App bar with title "Past GC Exams" or "GC Exam Practice"
+- Small user avatar circle on the top right
+- Notification bell icon with unread badge (optional)
+
+BODY CONTENT:
+Cards for each exam year, displayed as a vertical scrollable list. Each card shows:
+
+- The exam year in LARGE bold text (e.g. "2023" or "GC 2023")
+- Subtitle: how many subjects are available (e.g. "9 Subjects")
+- Small pill/badge showing total exam count (e.g. "9 Exams")
+- A row of subject chips/tags showing a few subject names (Math, English, Physics, etc.)
+- If more subjects exist than shown: "+3 more" text
+- A right arrow or chevron indicating it's tappable
+
+The cards should be visually distinct and inviting - students should WANT to tap them.
+
+BOTTOM NAVIGATION BAR:
+- 4 tabs: Home (dashboard icon) | Exams (quiz icon, this is the ACTIVE tab) | Results (chart icon) | Rankings (trophy icon)
+
+---
+
+STYLE GUIDELINES:
+- Modern, clean, student-friendly design
+- Color scheme: Primary indigo/blue with warm accent colors
+- Each year card can have a subtle gradient or color variation to differentiate years
+- Rounded corners on cards (16px radius)
+- Cards should have slight elevation/shadow
+- Subject chips should be small, compact, with soft background colors
+- The most recent year (2025) should feel prominent/top
+- Typography: Clean sans-serif, year numbers should be the visual anchor
+
+---
+
+DATA TO DISPLAY ON EACH CARD:
+- Year: 2025, 2024, 2023, 2022, 2021 (newest first)
+- Subject count: 9 each
+- Exam count: 9 each
+- Subject names: Mathematics, English, Physics, Chemistry, Biology, History, Geography, Economics, Entrepreneurship
+
+---
+
+SCREEN DIMENSIONS:
+- Mobile: 390 x 844 (iPhone 14 size)
+- Should also look good on tablet/web
+
+---
+
+REFERENCE SCREENS (similar apps):
+- Duolingo's lesson selection screen (card-based, inviting, colorful)
+- Quizlet's study set cards (clean, info-dense but scannable)
+- Google Classroom's class cards (simple, card-based layout)
+
+---
+
+TECHNICAL NOTES:
+- This is a Flutter app
+- Cards are tappable and navigate to a subjects list page
+- The page should have a pull-to-refresh gesture
+- Loading state: show shimmer/skeleton cards
+- Empty state: show illustration with "No exams available" message
+- Error state: show retry button
+
+---
+
+WHAT TO GENERATE:
+Create a high-fidelity mobile UI design for this exam years listing screen. Focus on making the year cards visually appealing and easy to scan. The design should feel modern, student-friendly, and encouraging (not boring like a form).
