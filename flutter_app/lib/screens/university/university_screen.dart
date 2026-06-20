@@ -33,8 +33,10 @@ class _UniversityScreenState extends State<UniversityScreen> with SingleTickerPr
       final uniData = await ApiService.getUniversities();
       final schData = await ApiService.getScholarships();
       setState(() {
-        _universities = (uniData['results'] as List).map((e) => University.fromJson(e)).toList();
-        _scholarships = (schData['results'] as List).map((e) => Scholarship.fromJson(e)).toList();
+        final uniList = uniData['results'] as List? ?? [];
+        final schList = schData['results'] as List? ?? [];
+        _universities = uniList.map((e) => University.fromJson(e)).toList();
+        _scholarships = schList.map((e) => Scholarship.fromJson(e)).toList();
         _isLoading = false;
       });
     } catch (e) {

@@ -44,19 +44,23 @@ class _RankingScreenState extends State<RankingScreen> with SingleTickerProvider
       switch (type) {
         case 'leaderboard':
           data = await ApiService.getLeaderboard();
-          _currentList = (data as List).map((e) => RankedUser.fromJson(e)).toList();
+          final list = data is List ? data : (data['results'] as List? ?? []);
+          _currentList = list.map((e) => RankedUser.fromJson(e)).toList();
           break;
         case 'national':
           data = await ApiService.getNationalRanking();
-          _currentList = (data['results'] as List).map((e) => RankedUser.fromJson(e)).toList();
+          final list = data['results'] as List? ?? [];
+          _currentList = list.map((e) => RankedUser.fromJson(e)).toList();
           break;
         case 'school':
           data = await ApiService.getSchoolRanking();
-          _currentList = (data['results'] as List).map((e) => RankedUser.fromJson(e)).toList();
+          final list = data['results'] as List? ?? [];
+          _currentList = list.map((e) => RankedUser.fromJson(e)).toList();
           break;
         case 'city':
           data = await ApiService.getCityRanking();
-          _currentList = (data['results'] as List).map((e) => RankedUser.fromJson(e)).toList();
+          final list = data['results'] as List? ?? [];
+          _currentList = list.map((e) => RankedUser.fromJson(e)).toList();
           break;
       }
       setState(() => _isLoading = false);

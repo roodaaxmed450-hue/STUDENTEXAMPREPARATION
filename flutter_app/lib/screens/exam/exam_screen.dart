@@ -252,7 +252,7 @@ class _ExamScreenState extends State<ExamScreen> {
                             ),
                             borderRadius: BorderRadius.circular(12),
                             color: _answers[currentQ.id] == option.key
-                                ? Theme.of(context).primaryColor.withValues(alpha: 0.1)
+                                ? Theme.of(context).primaryColor.withOpacity(0.1)
                                 : null,
                           ),
                           child: Row(

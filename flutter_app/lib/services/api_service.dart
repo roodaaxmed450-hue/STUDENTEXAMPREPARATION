@@ -196,7 +196,9 @@ class ApiService {
     try { data = jsonDecode(body); }
     catch (_) { return {'raw': body, 'status': res.statusCode}; }
     if (res.statusCode >= 200 && res.statusCode < 300) {
-      return data is Map<String, dynamic> ? data : {'data': data};
+      if (data is Map<String, dynamic>) return data;
+      if (data is List) return {'results': data};
+      return {'data': data};
     }
     throw ApiException(res.statusCode, data);
   }

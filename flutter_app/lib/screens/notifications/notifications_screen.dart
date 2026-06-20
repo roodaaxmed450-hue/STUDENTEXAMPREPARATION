@@ -23,7 +23,8 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
     try {
       final data = await ApiService.getNotifications();
       setState(() {
-        _notifications = (data['results'] as List).map((e) => AppNotification.fromJson(e)).toList();
+        final resultsList = data['results'] as List? ?? [];
+        _notifications = resultsList.map((e) => AppNotification.fromJson(e)).toList();
         _isLoading = false;
       });
     } catch (e) {

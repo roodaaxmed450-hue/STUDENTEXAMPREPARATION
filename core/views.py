@@ -127,7 +127,7 @@ def pending_students(request):
         role=User.Role.STUDENT,
     ).order_by('-date_joined')
     serializer = PendingStudentSerializer(pending, many=True)
-    return Response(serializer.data)
+    return Response({'results': serializer.data})
 
 
 @api_view(['POST'])
@@ -296,7 +296,7 @@ class QuestionViewSet(viewsets.ModelViewSet):
     search_fields = ['question_text']
 
     def get_serializer_class(self):
-        if self.action in ['list', 'retrieve'] and not self.request.user.is_staff:
+        if self.action in ['list', 'retrieve'] and not (self.request.user.is_authenticated and self.request.user.is_staff):
             return QuestionListSerializer
         return QuestionSerializer
 

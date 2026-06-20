@@ -69,7 +69,9 @@ class RegisterSerializer(serializers.ModelSerializer):
         return data
 
     def create(self, validated_data):
-        validated_data.pop('password_confirm')
+        validated_data.pop('password_confirm', None)
+        # Remove 'role' if passed by client — server always sets it to student
+        validated_data.pop('role', None)
         password = validated_data.pop('password')
         user = User(**validated_data)
         user.set_password(password)

@@ -26,7 +26,8 @@ class _ResultsScreenState extends State<ResultsScreen> {
       final resultsData = await ApiService.getResults();
       final analyticsData = await ApiService.getAnalytics();
       setState(() {
-        _results = (resultsData['results'] as List).map((e) => ExamResult.fromJson(e)).toList();
+        final resultsList = resultsData['results'] as List? ?? [];
+        _results = resultsList.map((e) => ExamResult.fromJson(e)).toList();
         _analytics = analyticsData;
         _isLoading = false;
       });
